@@ -6,6 +6,7 @@ Git workspace of social-media content publishing automation projects (submodules
 |---|---|
 | facebook-automation | Facebook |
 | instagram-automation | Instagram |
+| linkedin-automation | LinkedIn |
 | metadata-automation | Metadata |
 | pinterest-automation | Pinterest |
 | threads-automation | Threads |

@@ -25,3 +25,6 @@
 [submodule "automation-site"]
 	path = automation-site
 	url = git@github.com:suenot/automation-site.git
+[submodule "linkedin-automation"]
+	path = linkedin-automation
+	url = git@github.com:suenot/linkedin-automation.git
