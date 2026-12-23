@@ -28,3 +28,6 @@
 [submodule "linkedin-automation"]
 	path = linkedin-automation
 	url = git@github.com:suenot/linkedin-automation.git
+[submodule "inbox-automation"]
+	path = inbox-automation
+	url = git@github.com:suenot/inbox-automation.git

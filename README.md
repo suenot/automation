@@ -5,6 +5,7 @@ Git workspace of social-media content publishing automation projects (submodules
 | Submodule | Platform |
 |---|---|
 | facebook-automation | Facebook |
+| inbox-automation | Shared core of the message services: accounts, journal, HTTP API, CLI |
 | instagram-automation | Instagram |
 | linkedin-automation | LinkedIn |
 | metadata-automation | Metadata |
