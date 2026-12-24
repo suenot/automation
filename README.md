@@ -1,10 +1,10 @@
 # automation-workspace
 
-Command-line tools for your own social network accounts (submodules): they publish finished videos and, on LinkedIn, X, Instagram, Pinterest, TikTok and Threads, read and send direct messages; on YouTube, they read and answer the comments on your channel.
+Command-line tools for your own social network accounts (submodules): they publish finished videos and, on LinkedIn, X, Instagram, Pinterest, TikTok, Threads and Facebook, read and send direct messages; on YouTube, they read and answer the comments on your channel.
 
 | Submodule | What it does |
 |---|---|
-| facebook-automation | Publishes a video as a Facebook Reel |
+| facebook-automation | Messenger messages with a local HTTP API; publishes a Reel |
 | inbox-automation | Shared core of the message services: accounts, journal, HTTP API, CLI |
 | instagram-automation | Instagram direct messages with a local HTTP API; publishes Reels, photos and carousels |
 | linkedin-automation | LinkedIn messages: reads, sends, serves them on a local HTTP API |
