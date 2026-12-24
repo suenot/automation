@@ -1,19 +1,19 @@
 # automation-workspace
 
-Git workspace of social-media content publishing automation projects (submodules).
+Command-line tools for your own social network accounts (submodules): they publish finished videos and, on LinkedIn and X, read and send direct messages.
 
-| Submodule | Platform |
+| Submodule | What it does |
 |---|---|
-| facebook-automation | Facebook |
+| facebook-automation | Publishes a video as a Facebook Reel |
 | inbox-automation | Shared core of the message services: accounts, journal, HTTP API, CLI |
-| instagram-automation | Instagram |
-| linkedin-automation | LinkedIn |
-| metadata-automation | Metadata |
-| pinterest-automation | Pinterest |
-| threads-automation | Threads |
-| tiktok-automation | TikTok |
-| x-automation | X |
-| youtube-automation | YouTube |
+| instagram-automation | Publishes Instagram Reels, photos and carousels |
+| linkedin-automation | LinkedIn messages: reads, sends, serves them on a local HTTP API |
+| metadata-automation | Drafts titles, captions and tags for every platform from one brief |
+| pinterest-automation | Publishes a video Pin |
+| threads-automation | Publishes a video on Threads |
+| tiktok-automation | Publishes a video through TikTok Studio |
+| x-automation | X direct messages with a local HTTP API; feed, search, replies and video posts |
+| youtube-automation | Prepares metadata and uploads through YouTube Studio |
 | automation-site | Next.js site, https://automation.suenot.com |
 
 Clone: `git clone --recurse-submodules <url>`. Update all: `git submodule update --remote`.
