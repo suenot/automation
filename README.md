@@ -1,6 +1,6 @@
 # automation-workspace
 
-Command-line tools for your own social network accounts (submodules): they publish finished videos and, on LinkedIn, X, Instagram, Pinterest, TikTok and Threads, read and send direct messages.
+Command-line tools for your own social network accounts (submodules): they publish finished videos and, on LinkedIn, X, Instagram, Pinterest, TikTok and Threads, read and send direct messages; on YouTube, they read and answer the comments on your channel.
 
 | Submodule | What it does |
 |---|---|
@@ -13,7 +13,7 @@ Command-line tools for your own social network accounts (submodules): they publi
 | threads-automation | Threads direct messages with a local HTTP API; publishes a video on Threads |
 | tiktok-automation | TikTok direct messages with a local HTTP API; publishes videos through TikTok Studio |
 | x-automation | X direct messages with a local HTTP API; feed, search, replies and video posts |
-| youtube-automation | Prepares metadata and uploads through YouTube Studio |
+| youtube-automation | Reads and answers the comments on your channel, with a local HTTP API; prepares metadata and uploads through YouTube Studio |
 | automation-site | Next.js site, https://automation.suenot.com |
 
 Clone: `git clone --recurse-submodules <url>`. Update all: `git submodule update --remote`.
